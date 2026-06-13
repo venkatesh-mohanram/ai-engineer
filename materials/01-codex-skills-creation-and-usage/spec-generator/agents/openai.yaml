@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec Generator"
+  short_description: "Generate implementation-ready specs from PRDs"
+  default_prompt: "Use $spec-generator to turn this PRD into implementation-ready spec files."

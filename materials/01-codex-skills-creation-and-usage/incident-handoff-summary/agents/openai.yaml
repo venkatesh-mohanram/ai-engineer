@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident Handoff Summary"
+  short_description: "Standardize incident notes into handoffs"
+  default_prompt: "Use $incident-handoff-summary to turn these incident notes into a standardized handoff summary."

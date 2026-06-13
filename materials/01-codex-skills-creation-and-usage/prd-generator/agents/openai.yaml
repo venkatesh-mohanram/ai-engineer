@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Generator"
+  short_description: "Turn rough requirements into formal PRDs"
+  default_prompt: "Use $prd-generator to turn this rough feature idea into a PRD."
