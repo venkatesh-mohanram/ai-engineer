@@ -131,6 +131,39 @@ $spec-generator
 
 If your Codex build supports slash aliases, the example prompts below can start with `/incident-handoff-summary`. If it expects skill mentions, replace the leading slash with `$incident-handoff-summary`.
 
+## Without the skill: prompt required
+
+Without the skill, the engineer has to include the structure, section order, and behavioral rules in every prompt.
+
+Copy-ready prompt:
+
+```text
+Turn the incident notes below into a standardized incident handoff summary.
+
+Use exactly these sections, in this order:
+
+1. Summary
+2. Severity / status
+3. Impact
+4. Timeline
+5. Suspected root cause
+6. Mitigation taken
+7. Open questions
+8. Next steps
+9. Follow-up owners
+
+Rules:
+- Keep each section short and clear.
+- Use bullets under Timeline and Next steps.
+- Do not invent missing facts.
+- Call out missing information explicitly.
+- Preserve uncertainty where the notes are incomplete.
+- Use plain language for engineering, support, and leadership.
+
+Incident notes:
+[paste notes here]
+```
+
 ## Demo example 1: checkout incident
 
 Copy-ready prompt:
